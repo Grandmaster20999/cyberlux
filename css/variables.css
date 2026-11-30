@@ -1,0 +1,81 @@
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-canvas: #11151d;
+  --bg-surface: #181d28;
+  --bg-surface-alt: #212837;
+  --bg-header: rgba(17, 21, 29, 0.88);
+  --border-subtle: rgba(120, 178, 255, 0.16);
+  --border-strong: rgba(41, 197, 255, 0.36);
+
+  --text-primary: #e8eef7;
+  --text-secondary: #a8b7ce;
+  --text-muted: #7f91ad;
+
+  --accent: #29c5ff;
+  --accent-hover: #5ad4ff;
+  --accent-strong: #0ea5e9;
+  --accent-soft: rgba(41, 197, 255, 0.14);
+  --accent-ink: #071422;
+
+  --highlight: #ffbe3b;
+  --highlight-soft: rgba(255, 190, 59, 0.14);
+  --highlight-ink: #1a1204;
+
+  --success: #7bd899;
+  --success-soft: rgba(123, 216, 153, 0.12);
+  --error: #f28b82;
+  --error-soft: rgba(242, 139, 130, 0.12);
+  --warning: #fdd663;
+  --warning-soft: rgba(253, 214, 99, 0.12);
+
+  --shadow-card: 0 12px 30px -12px rgba(4, 10, 22, 0.72);
+  --shadow-toast: 0 14px 36px -8px rgba(4, 10, 22, 0.82);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg-canvas: #f4f7fc;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #e8effa;
+  --bg-header: rgba(244, 247, 252, 0.92);
+  --border-subtle: rgba(18, 48, 96, 0.12);
+  --border-strong: rgba(0, 102, 255, 0.28);
+
+  --text-primary: #111827;
+  --text-secondary: #3f4f66;
+  --text-muted: #61718a;
+
+  --accent: #0066ff;
+  --accent-hover: #0052cc;
+  --accent-strong: #0284c7;
+  --accent-soft: rgba(0, 102, 255, 0.1);
+  --accent-ink: #ffffff;
+
+  --highlight: #d97706;
+  --highlight-soft: rgba(217, 119, 6, 0.12);
+  --highlight-ink: #ffffff;
+
+  --success: #137333;
+  --success-soft: rgba(19, 115, 51, 0.1);
+  --error: #c5221f;
+  --error-soft: rgba(197, 34, 31, 0.1);
+  --warning: #a15c00;
+  --warning-soft: rgba(161, 92, 0, 0.1);
+
+  --shadow-card: 0 10px 28px -14px rgba(15, 36, 74, 0.18);
+  --shadow-toast: 0 14px 32px -10px rgba(15, 36, 74, 0.24);
+}
+
+:root {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --radius-outer: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+
+  --container-max: 1200px;
+  --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1c2332"/>
+      <stop offset="100%" stop-color="#131720"/>
+    </linearGradient>
+    <radialGradient id="backlight6" cx="50%" cy="50%" r="50%">
+      <stop offset="60%" stop-color="#a8c7fa" stop-opacity="0.55"/>
+      <stop offset="82%" stop-color="#8ab4f8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8ab4f8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass6" x1="250" y1="100" x2="550" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4e6894"/>
+      <stop offset="45%" stop-color="#2c3a54"/>
+      <stop offset="100%" stop-color="#1e2738"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="16" fill="url(#bg6)"/>
+  <!-- Organic backlit glow -->
+  <ellipse cx="400" cy="300" rx="210" ry="230" fill="url(#backlight6)"/>
+  <!-- Frameless organic mirror silhouette -->
+  <path d="M398 96 C482 96 544 156 548 244 C552 340 526 488 410 496 C308 504 248 432 254 316 C260 198 310 96 398 96 Z" fill="url(#glass6)" stroke="#b6d0fa" stroke-opacity="0.7" stroke-width="2.5"/>
+  <!-- Subtle glass diagonal reflection -->
+  <path d="M322 184 L452 138" stroke="#e4efff" stroke-opacity="0.28" stroke-width="14" stroke-linecap="round"/>
+  <path d="M294 252 L486 184" stroke="#e4efff" stroke-opacity="0.16" stroke-width="8" stroke-linecap="round"/>
+  <!-- Touch sensor indicator -->
+  <circle cx="400" cy="442" r="9" fill="none" stroke="#a8c7fa" stroke-opacity="0.7" stroke-width="2"/>
+</svg>

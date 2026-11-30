@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d2432"/>
+      <stop offset="100%" stop-color="#141923"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#a8c7fa" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#8ab4f8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#8ab4f8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shade1" cx="42%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#e8effa"/>
+      <stop offset="70%" stop-color="#a7bfe6"/>
+      <stop offset="100%" stop-color="#6985b3"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" rx="16" fill="url(#bg1)"/>
+  <circle cx="485" cy="215" r="190" fill="url(#glow1)"/>
+  <ellipse cx="320" cy="516" rx="115" ry="16" fill="#090c11" fill-opacity="0.6"/>
+  <!-- Marble weighted base -->
+  <rect x="235" y="486" width="160" height="24" rx="12" fill="#2c3648" stroke="#6483b5" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Slender arched stem -->
+  <path d="M295 486 L295 250 C295 140 365 92 440 92 C482 92 496 122 496 154" stroke="#4f6b99" stroke-width="10" stroke-linecap="round"/>
+  <path d="M295 486 L295 250 C295 140 365 92 440 92 C482 92 496 122 496 154" stroke="#8ab4f8" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round"/>
+  <!-- Collar -->
+  <rect x="480" y="148" width="32" height="16" rx="4" fill="#35435c" stroke="#8ab4f8" stroke-opacity="0.5" stroke-width="1.5"/>
+  <!-- Opal glass dome shade -->
+  <path d="M402 222 C402 172 444 156 496 156 C548 156 590 172 590 222 Z" fill="url(#shade1)"/>
+  <ellipse cx="496" cy="222" rx="94" ry="14" fill="#d9e7ff" fill-opacity="0.75"/>
+</svg>

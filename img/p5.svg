@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b2230"/>
+      <stop offset="100%" stop-color="#131721"/>
+    </linearGradient>
+    <linearGradient id="vase5" x1="280" y1="150" x2="520" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5874a1"/>
+      <stop offset="50%" stop-color="#35496b"/>
+      <stop offset="100%" stop-color="#212e45"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="16" fill="url(#bg5)"/>
+  <ellipse cx="400" cy="492" rx="130" ry="18" fill="#090c11" fill-opacity="0.6"/>
+  <!-- Organic botanical stem accent -->
+  <path d="M402 180 C402 130 432 94 468 78" stroke="#8ab4f8" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="456" cy="96" rx="16" ry="8" transform="rotate(-32 456 96)" fill="#8ab4f8" fill-opacity="0.35"/>
+  <ellipse cx="424" cy="126" rx="14" ry="7" transform="rotate(24 424 126)" fill="#8ab4f8" fill-opacity="0.28"/>
+  <!-- Sculptural ceramic vase silhouette -->
+  <path d="M352 162 L448 162 L440 218 C484 256 508 314 500 388 C494 446 462 480 438 482 L362 482 C338 480 306 446 300 388 C292 314 316 256 360 218 Z" fill="url(#vase5)" stroke="#8ab4f8" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Rim -->
+  <ellipse cx="400" cy="162" rx="48" ry="10" fill="#23314a" stroke="#8ab4f8" stroke-opacity="0.6" stroke-width="1.5"/>
+  <!-- Ribbed vertical grooves -->
+  <path d="M346 254 C330 315 330 400 348 468" stroke="#8ab4f8" stroke-opacity="0.22" stroke-width="3" stroke-linecap="round"/>
+  <path d="M376 240 C366 312 366 404 378 474" stroke="#8ab4f8" stroke-opacity="0.26" stroke-width="3" stroke-linecap="round"/>
+  <path d="M424 240 C434 312 434 404 422 474" stroke="#8ab4f8" stroke-opacity="0.18" stroke-width="3" stroke-linecap="round"/>
+  <path d="M454 254 C470 315 470 400 452 468" stroke="#8ab4f8" stroke-opacity="0.14" stroke-width="3" stroke-linecap="round"/>
+</svg>

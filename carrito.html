@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrito y favoritos — CyberLUX</title>
+    <meta
+      name="description"
+      content="Gestiona tu carrito de compras, códigos promocionales y lista de favoritos en CyberLUX."
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("boreal_theme");
+          document.documentElement.dataset.theme = t === "light" ? "light" : "dark";
+        } catch (e) {
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/variables.css" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+    <link rel="stylesheet" href="/css/pages.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand-wordmark">Cyber<span>LUX</span></a>
+
+        <nav class="site-nav" aria-label="Navegación principal">
+          <a href="index.html" class="site-nav__link">Inicio</a>
+          <a href="catalogo.html" class="site-nav__link">Catálogo</a>
+          <a href="catalogo.html?favoritos=1" class="site-nav__link">Favoritos</a>
+          <a href="contacto.html" class="site-nav__link">Contacto</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="carrito.html" class="btn btn-primary btn-sm" aria-current="page">
+            Carrito (<span class="js-cart-count tabular-nums">0</span>)
+          </a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer">
+        <nav class="mobile-drawer__links" aria-label="Menú móvil">
+          <a href="index.html" class="mobile-drawer__link">Inicio</a>
+          <a href="catalogo.html" class="mobile-drawer__link">Catálogo</a>
+          <a href="catalogo.html?favoritos=1" class="mobile-drawer__link">Favoritos</a>
+          <a href="contacto.html" class="mobile-drawer__link">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-head">
+        <div class="container page-head__row">
+          <div>
+            <h1 class="page-head__title">Tu carrito</h1>
+            <p class="page-head__desc">
+              Revisa las cantidades, aplica códigos promocionales (prueba <strong>CYBERLUX10</strong>) y confirma tu pedido.
+            </p>
+          </div>
+          <button type="button" class="theme-toggle js-theme-toggle" aria-pressed="true">
+            Modo claro
+          </button>
+        </div>
+      </section>
+
+      <section class="container" aria-label="Contenido del carrito">
+        <div id="cart-content" aria-live="polite"></div>
+      </section>
+
+      <section class="section" aria-labelledby="favs-heading">
+        <div class="container">
+          <div class="section__header">
+            <div>
+              <h2 id="favs-heading" class="section__title">Guardados en favoritos</h2>
+              <p class="section__subtitle">
+                <span id="favorites-count" class="tabular-nums">0 guardados</span> · Añádelos al carrito cuando lo necesites.
+              </p>
+            </div>
+            <a href="catalogo.html" class="btn btn-secondary btn-sm">Explorar catálogo</a>
+          </div>
+          <div id="favorites-grid" class="product-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <span class="brand-wordmark">Cyber<span>LUX</span></span>
+          <span class="site-footer__copy">© 2026 CyberLUX. Iluminación arquitectónica y decoración para el hogar.</span>
+        </div>
+
+        <nav class="site-footer__links" aria-label="Enlaces del pie">
+          <a href="index.html">Inicio</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="carrito.html">Carrito y favoritos</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="/cyberlux.zip" download="cyberlux.zip">Descargar ZIP</a>
+          <button type="button" class="theme-toggle js-theme-toggle" aria-pressed="true">
+            Modo claro
+          </button>
+        </nav>
+      </div>
+    </footer>
+
+    <script type="module" src="/js/carrito.js"></script>
+  </body>
+</html>

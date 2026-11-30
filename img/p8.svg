@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b2230"/>
+      <stop offset="100%" stop-color="#131720"/>
+    </linearGradient>
+    <linearGradient id="tray8" x1="160" y1="340" x2="640" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3c495e"/>
+      <stop offset="100%" stop-color="#222a38"/>
+    </linearGradient>
+    <linearGradient id="vessel8" x1="420" y1="220" x2="540" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8ab4f8" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#295299" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="16" fill="url(#bg8)"/>
+  <ellipse cx="400" cy="442" rx="250" ry="24" fill="#090c11" fill-opacity="0.6"/>
+  <!-- Oval terrazzo tray -->
+  <ellipse cx="400" cy="396" rx="236" ry="52" fill="url(#tray8)" stroke="#6284ba" stroke-opacity="0.45" stroke-width="2"/>
+  <ellipse cx="400" cy="390" rx="212" ry="40" fill="#202836" stroke="#8ab4f8" stroke-opacity="0.2" stroke-width="1"/>
+  <!-- Terrazzo mineral flecks -->
+  <circle cx="268" cy="394" r="5" fill="#8ab4f8" fill-opacity="0.45"/>
+  <circle cx="318" cy="408" r="4" fill="#cdd9ed" fill-opacity="0.4"/>
+  <circle cx="364" cy="382" r="6" fill="#5e7eb3" fill-opacity="0.5"/>
+  <circle cx="536" cy="400" r="5" fill="#cdd9ed" fill-opacity="0.35"/>
+  <!-- Decorative stone sphere -->
+  <circle cx="312" cy="348" r="42" fill="#2d384c" stroke="#8ab4f8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Tinted cobalt borosilicate candle vessel -->
+  <rect x="424" y="238" width="112" height="150" rx="16" fill="url(#vessel8)" stroke="#b6d0fa" stroke-opacity="0.55" stroke-width="1.5"/>
+  <!-- Soft warm candle flame glow inside vessel -->
+  <ellipse cx="480" cy="316" rx="22" ry="28" fill="#ffe7b3" fill-opacity="0.45"/>
+  <path d="M480 288 C490 304 490 322 480 326 C470 322 470 304 480 288 Z" fill="#fff0cc"/>
+</svg>

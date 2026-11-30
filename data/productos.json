@@ -1,0 +1,215 @@
+[
+  {
+    "id": "p1",
+    "sku": "CLX-LM-01",
+    "nombre": "Lámpara de Pie Arco Bruma",
+    "categoria": "Lámparas",
+    "precio": 389,
+    "imagen": "/src/assets/images/cyberlux_arc_lamp_1795139872545.jpg",
+    "imagenFallback": "/img/p1.svg",
+    "destacado": true,
+    "enStock": true,
+    "etiqueta": "Pieza de salón",
+    "descripcionCorta": "Luminaria de pie con mástil esbelto de aluminio y pantalla en vidrio opalino soplado.",
+    "descripcionLarga": "Diseñada para acompañar zonas de lectura y sofás principales sin recargar el espacio. Su difusor de vidrio opalino suaviza el haz lumínico eliminando deslumbramientos y creando una atmósfera serena en el salón.",
+    "acabados": [
+      { "nombre": "Azul Orbital", "hex": "#4f86f7" },
+      { "nombre": "Grafito Mate", "hex": "#2f3644" },
+      { "nombre": "Latón Cepillado", "hex": "#c9b382" }
+    ],
+    "especificaciones": {
+      "Temperatura de color": "2700 K cálida regulable",
+      "Flujo luminoso": "1,150 lúmenes",
+      "Materiales": "Aluminio anodizado y vidrio opalino",
+      "Base": "Mármol reconstituido antideslizante",
+      "Dimensiones": "1680 × 380 × 320 mm",
+      "Garantía": "3 años"
+    }
+  },
+  {
+    "id": "p2",
+    "sku": "CLX-LM-02",
+    "nombre": "Lámpara de Mesa Domo Cobalto",
+    "categoria": "Lámparas",
+    "precio": 195,
+    "imagen": "/src/assets/images/cyberlux_dome_lamp_1795139871686.jpg",
+    "imagenFallback": "/img/p2.svg",
+    "destacado": true,
+    "enStock": true,
+    "etiqueta": "Más vendida",
+    "descripcionCorta": "Lámpara de sobremesa con cúpula de cristal translúcido y regulador táctil de intensidad.",
+    "descripcionLarga": "Ideal para mesitas de noche, aparadores o estanterías abiertas. Su cuerpo cilíndrico de acero lacado alberga un módulo LED cálido con atenuación progresiva en tres niveles para iluminar veladas tranquilas.",
+    "acabados": [
+      { "nombre": "Cobalto Nocturno", "hex": "#2a5699" },
+      { "nombre": "Pizarra Suave", "hex": "#3b4659" },
+      { "nombre": "Blanco Tiza", "hex": "#dde4ef" }
+    ],
+    "especificaciones": {
+      "Temperatura de color": "2200 K – 3000 K (Dim-to-Warm)",
+      "Control": "Regulador táctil de 3 pasos",
+      "Índice CRI": "Ra ≥ 95",
+      "Cable": "Textil trenzado de 1.8 m",
+      "Dimensiones": "310 × Ø 240 mm",
+      "Garantía": "3 años"
+    }
+  },
+  {
+    "id": "p3",
+    "sku": "CLX-AP-03",
+    "nombre": "Aplique Mural Eclipse Azur",
+    "categoria": "Apliques",
+    "precio": 165,
+    "imagen": "/src/assets/images/cyberlux_wall_sconce_1795139871549.jpg",
+    "imagenFallback": "/img/p3.svg",
+    "destacado": true,
+    "enStock": true,
+    "etiqueta": "Luz indirecta",
+    "descripcionCorta": "Aplique de pared circular que proyecta un halo indirecto envolvente sobre pasillos y dormitorios.",
+    "descripcionLarga": "Su disco frontal flotante oculta por completo la fuente de luz, bañando la pared con un resplandor suave y homogéneo. Perfecto para crear profundidad arquitectónica en recibidores o junto al cabecero.",
+    "acabados": [
+      { "nombre": "Azul Pizarra", "hex": "#3c5a82" },
+      { "nombre": "Negro Carbón", "hex": "#22262e" },
+      { "nombre": "Arena Mineral", "hex": "#b7bcc7" }
+    ],
+    "especificaciones": {
+      "Tipo de luz": "Indirecta perimetral 360°",
+      "Potencia": "12 W LED integrado (900 lm)",
+      "Temperatura": "2700 K luz cálida",
+      "Instalación": "Empotrado a caja estándar",
+      "Diámetro": "280 mm (fondo 48 mm)",
+      "Garantía": "3 años"
+    }
+  },
+  {
+    "id": "p4",
+    "sku": "CLX-LM-04",
+    "nombre": "Colgante Lineal Horizon 120",
+    "categoria": "Lámparas",
+    "precio": 298,
+    "imagen": "/src/assets/images/cyberlux_linear_pendant_1795139872040.jpg",
+    "imagenFallback": "/img/p4.svg",
+    "destacado": true,
+    "enStock": true,
+    "etiqueta": null,
+    "descripcionCorta": "Luminaria suspendida de perfil delgado para mesas de comedor e islas de cocina.",
+    "descripcionLarga": "Combina iluminación directa descendente sobre la mesa con una sutil línea ambiental hacia el techo. Su altura se ajusta con tensores de acero casi invisibles para integrarse en techos altos o estándar.",
+    "acabados": [
+      { "nombre": "Grafito Mate", "hex": "#2c313c" },
+      { "nombre": "Azul Noche", "hex": "#28426b" }
+    ],
+    "especificaciones": {
+      "Longitud": "1,200 mm",
+      "Flujo luminoso": "1,800 lúmenes regulables (TRIAC)",
+      "Temperatura": "3000 K blanco cálido",
+      "Suspensión": "Cables de acero hasta 1.6 m",
+      "Material": "Aluminio extruido y difusor acrílico",
+      "Garantía": "3 años"
+    }
+  },
+  {
+    "id": "p5",
+    "sku": "CLX-DC-05",
+    "nombre": "Jarrón Escultórico Onda Cerámica",
+    "categoria": "Decoración",
+    "precio": 118,
+    "imagen": "/src/assets/images/cyberlux_ceramic_vase_1795139871744.jpg",
+    "imagenFallback": "/img/p5.svg",
+    "destacado": false,
+    "enStock": true,
+    "etiqueta": "Artesanal",
+    "descripcionCorta": "Pieza de gres cerámico con relieve acanalado y esmalte mineral satinado impermeable.",
+    "descripcionLarga": "Moldeado en pequeños lotes y cocido a alta temperatura para lograr un acabado táctil resistente al agua. Funciona tanto con ramas frescas o preservadas como objeto escultórico en consolas y librerías.",
+    "acabados": [
+      { "nombre": "Azul Acero", "hex": "#3d5475" },
+      { "nombre": "Basalto Mate", "hex": "#252932" },
+      { "nombre": "Piedra Clara", "hex": "#d4dce8" }
+    ],
+    "especificaciones": {
+      "Material": "Gres cerámico esmaltado a 1,240 °C",
+      "Acabado interior": "Impermeable para flores frescas",
+      "Base": "Fieltro protector integrado",
+      "Dimensiones": "285 × Ø 165 mm",
+      "Peso": "1,450 g",
+      "Origen": "Producción de taller limitado"
+    }
+  },
+  {
+    "id": "p6",
+    "sku": "CLX-DC-06",
+    "nombre": "Espejo Orgánico Niebla con Halo LED",
+    "categoria": "Decoración",
+    "precio": 340,
+    "imagen": "/src/assets/images/cyberlux_halo_mirror_1795139871767.jpg",
+    "imagenFallback": "/img/p6.svg",
+    "destacado": false,
+    "enStock": true,
+    "etiqueta": "Edición Hogar",
+    "descripcionCorta": "Espejo asimétrico de cristal sin marco con retroiluminación LED cálida y sensor táctil.",
+    "descripcionLarga": "Amplía visualmente recibidores, vestidores o salones gracias a su silueta fluida de bordes pulidos. Incorpora una tira LED trasera de alto índice cromático protegida contra la humedad.",
+    "acabados": [
+      { "nombre": "Plata Clara", "hex": "#b7c2d4" },
+      { "nombre": "Tinte Azul Humo", "hex": "#4d678f" }
+    ],
+    "especificaciones": {
+      "Cristal": "Vidrio ecológico de 5 mm sin cobre",
+      "Iluminación": "Retroiluminado 3000 K (CRI 95)",
+      "Protección": "IP44 apto para baño y vestidor",
+      "Dimensiones": "880 × 620 × 28 mm",
+      "Peso": "7.8 kg",
+      "Garantía": "3 años"
+    }
+  },
+  {
+    "id": "p7",
+    "sku": "CLX-AP-07",
+    "nombre": "Aplique Exterior Celosía Nocturna",
+    "categoria": "Apliques",
+    "precio": 148,
+    "imagen": "/src/assets/images/cyberlux_exterior_sconce_1795139871586.jpg",
+    "imagenFallback": "/img/p7.svg",
+    "destacado": false,
+    "enStock": false,
+    "etiqueta": "Bajo pedido",
+    "descripcionCorta": "Luminaria arquitectónica de doble haz superior e inferior con sellado estanco IP65.",
+    "descripcionLarga": "Proyecta dos conos de luz cálida regulables en ángulo sobre fachadas, terrazas y porches. Su cuerpo en aluminio fundido resiste lluvia, polvo y salinidad costera.",
+    "acabados": [
+      { "nombre": "Azul Índigo", "hex": "#2f4b7c" },
+      { "nombre": "Antracita", "hex": "#2a303b" }
+    ],
+    "especificaciones": {
+      "Protección": "IP65 exterior e intemperie",
+      "Haz de luz": "Doble haz regulable (15° – 90°)",
+      "Potencia": "2 × 6 W LED",
+      "Temperatura": "2700 K",
+      "Dimensiones": "180 × 95 × 90 mm",
+      "Garantía": "5 años exterior"
+    }
+  },
+  {
+    "id": "p8",
+    "sku": "CLX-OB-08",
+    "nombre": "Bandeja Centro Terrazo y Vidrio",
+    "categoria": "Objetos",
+    "precio": 92,
+    "imagen": "/src/assets/images/cyberlux_terrazzo_tray_1795139871306.jpg",
+    "imagenFallback": "/img/p8.svg",
+    "destacado": false,
+    "enStock": true,
+    "etiqueta": null,
+    "descripcionCorta": "Bandeja decorativa de terrazo mineral con portavelas de vidrio cobalto desmontable.",
+    "descripcionLarga": "Pensada para mesas de centro, aparadores o entradas del hogar. Combina la textura mate de piedra natural prensada con un vaso de vidrio coloreado en masa para velas o pequeños objetos.",
+    "acabados": [
+      { "nombre": "Azul Cobalto", "hex": "#3362ad" },
+      { "nombre": "Terrazo Grafito", "hex": "#292e39" },
+      { "nombre": "Bruma Clara", "hex": "#aeb8c7" }
+    ],
+    "especificaciones": {
+      "Materiales": "Terrazo mineral sellado y vidrio borosilicato",
+      "Incluye": "Bandeja ovalada + vaso portavelas",
+      "Base": "Corcho natural antideslizante",
+      "Dimensiones": "320 × 160 × 24 mm",
+      "Peso": "1,180 g",
+      "Garantía": "2 años"
+    }
+  }
+]

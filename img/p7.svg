@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b2230"/>
+      <stop offset="100%" stop-color="#131721"/>
+    </linearGradient>
+    <linearGradient id="upBeam" x1="400" y1="230" x2="400" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a8c7fa" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#8ab4f8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="downBeam" x1="400" y1="370" x2="400" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a8c7fa" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#8ab4f8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sconce7" x1="330" y1="220" x2="470" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3c4c69"/>
+      <stop offset="100%" stop-color="#222a3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="16" fill="url(#bg7)"/>
+  <!-- Dual architectural wall beams -->
+  <polygon points="354,232 446,232 536,64 264,64" fill="url(#upBeam)"/>
+  <polygon points="354,368 446,368 536,540 264,540" fill="url(#downBeam)"/>
+  <!-- Sconce body -->
+  <rect x="336" y="226" width="128" height="148" rx="16" fill="url(#sconce7)" stroke="#7094cc" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="354" y="246" width="92" height="108" rx="8" fill="#1b2230" stroke="#8ab4f8" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Louver horizontal fins -->
+  <line x1="368" y1="280" x2="432" y2="280" stroke="#8ab4f8" stroke-opacity="0.38" stroke-width="4" stroke-linecap="round"/>
+  <line x1="368" y1="300" x2="432" y2="300" stroke="#8ab4f8" stroke-opacity="0.38" stroke-width="4" stroke-linecap="round"/>
+  <line x1="368" y1="320" x2="432" y2="320" stroke="#8ab4f8" stroke-opacity="0.38" stroke-width="4" stroke-linecap="round"/>
+</svg>
