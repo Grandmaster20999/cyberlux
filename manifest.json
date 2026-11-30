@@ -1,8 +1,8 @@
 {
   "name": "CyberLUX — Iluminación y Decoración",
   "short_name": "CyberLUX",
-  "start_url": "/cyberlux/",
-  "scope": "/cyberlux/",
+  "start_url": "./",
+"scope": "./",
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#2563eb",
