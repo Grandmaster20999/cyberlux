@@ -12,7 +12,8 @@
       (function () {
         try {
           var t = localStorage.getItem("boreal_theme");
-          document.documentElement.dataset.theme = t === "light" ? "light" : "dark";
+          document.documentElement.dataset.theme =
+            t === "light" ? "light" : "dark";
         } catch (e) {
           document.documentElement.dataset.theme = "dark";
         }
@@ -24,10 +25,10 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/variables.css" />
-    <link rel="stylesheet" href="/css/base.css" />
-    <link rel="stylesheet" href="/css/components.css" />
-    <link rel="stylesheet" href="/css/pages.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
   </head>
   <body>
     <header class="site-header">
@@ -36,8 +37,12 @@
 
         <nav class="site-nav" aria-label="Navegación principal">
           <a href="index.html" class="site-nav__link">Inicio</a>
-          <a href="catalogo.html" class="site-nav__link" aria-current="page">Catálogo</a>
-          <a href="catalogo.html?favoritos=1" class="site-nav__link">Favoritos</a>
+          <a href="catalogo.html" class="site-nav__link" aria-current="page"
+            >Catálogo</a
+          >
+          <a href="catalogo.html?favoritos=1" class="site-nav__link"
+            >Favoritos</a
+          >
           <a href="contacto.html" class="site-nav__link">Contacto</a>
         </nav>
 
@@ -53,7 +58,15 @@
             aria-expanded="false"
             aria-controls="mobile-drawer"
           >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
               <line x1="3" y1="6" x2="21" y2="6" />
               <line x1="3" y1="12" x2="21" y2="12" />
               <line x1="3" y1="18" x2="21" y2="18" />
@@ -65,8 +78,15 @@
       <div id="mobile-drawer" class="mobile-drawer">
         <nav class="mobile-drawer__links" aria-label="Menú móvil">
           <a href="index.html" class="mobile-drawer__link">Inicio</a>
-          <a href="catalogo.html" class="mobile-drawer__link" aria-current="page">Catálogo</a>
-          <a href="catalogo.html?favoritos=1" class="mobile-drawer__link">Favoritos</a>
+          <a
+            href="catalogo.html"
+            class="mobile-drawer__link"
+            aria-current="page"
+            >Catálogo</a
+          >
+          <a href="catalogo.html?favoritos=1" class="mobile-drawer__link"
+            >Favoritos</a
+          >
           <a href="contacto.html" class="mobile-drawer__link">Contacto</a>
         </nav>
       </div>
@@ -78,10 +98,15 @@
           <div>
             <h1 class="page-head__title">Catálogo completo</h1>
             <p class="page-head__desc">
-              Filtra por categoría, precio máximo, disponibilidad o consulta tus piezas guardadas en favoritos.
+              Filtra por categoría, precio máximo, disponibilidad o consulta tus
+              piezas guardadas en favoritos.
             </p>
           </div>
-          <button type="button" class="theme-toggle js-theme-toggle" aria-pressed="true">
+          <button
+            type="button"
+            class="theme-toggle js-theme-toggle"
+            aria-pressed="true"
+          >
             Modo claro
           </button>
         </div>
@@ -90,30 +115,70 @@
       <section class="container" aria-label="Filtros y listado de productos">
         <div class="catalog-toolbar">
           <div class="catalog-toolbar__top">
-            <div class="filter-tabs" role="group" aria-label="Filtrar por categoría">
-              <button type="button" class="filter-tab js-cat-tab is-active" data-category="Todos" aria-pressed="true">
+            <div
+              class="filter-tabs"
+              role="group"
+              aria-label="Filtrar por categoría"
+            >
+              <button
+                type="button"
+                class="filter-tab js-cat-tab is-active"
+                data-category="Todos"
+                aria-pressed="true"
+              >
                 Todos
               </button>
-              <button type="button" class="filter-tab js-cat-tab" data-category="Lámparas" aria-pressed="false">
+              <button
+                type="button"
+                class="filter-tab js-cat-tab"
+                data-category="Lámparas"
+                aria-pressed="false"
+              >
                 Lámparas
               </button>
-              <button type="button" class="filter-tab js-cat-tab" data-category="Apliques" aria-pressed="false">
+              <button
+                type="button"
+                class="filter-tab js-cat-tab"
+                data-category="Apliques"
+                aria-pressed="false"
+              >
                 Apliques
               </button>
-              <button type="button" class="filter-tab js-cat-tab" data-category="Decoración" aria-pressed="false">
+              <button
+                type="button"
+                class="filter-tab js-cat-tab"
+                data-category="Decoración"
+                aria-pressed="false"
+              >
                 Decoración
               </button>
-              <button type="button" class="filter-tab js-cat-tab" data-category="Objetos" aria-pressed="false">
+              <button
+                type="button"
+                class="filter-tab js-cat-tab"
+                data-category="Objetos"
+                aria-pressed="false"
+              >
                 Objetos
               </button>
             </div>
 
             <div class="search-box">
-              <svg class="search-box__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <svg
+                class="search-box__icon"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
                 <circle cx="11" cy="11" r="8" />
                 <line x1="21" y1="21" x2="16.65" y2="16.65" />
               </svg>
-              <label for="filter-search" class="sr-only">Buscar productos</label>
+              <label for="filter-search" class="sr-only"
+                >Buscar productos</label
+              >
               <input
                 id="filter-search"
                 type="search"
@@ -127,8 +192,17 @@
             <div class="catalog-controls-right">
               <label class="range-control" for="filter-price">
                 <span>Precio máx.:</span>
-                <input id="filter-price" type="range" min="80" max="400" step="10" value="400" />
-                <strong id="filter-price-value" class="tabular-nums">$400.00</strong>
+                <input
+                  id="filter-price"
+                  type="range"
+                  min="80"
+                  max="400"
+                  step="10"
+                  value="400"
+                />
+                <strong id="filter-price-value" class="tabular-nums"
+                  >$400.00</strong
+                >
               </label>
 
               <label class="checkbox-control" for="filter-stock">
@@ -144,14 +218,22 @@
 
             <div class="catalog-controls-right">
               <label for="filter-sort" class="sr-only">Ordenar productos</label>
-              <select id="filter-sort" class="field-select" style="width: auto; min-width: 200px;">
+              <select
+                id="filter-sort"
+                class="field-select"
+                style="width: auto; min-width: 200px"
+              >
                 <option value="featured">Orden: Destacados</option>
                 <option value="price-asc">Precio: menor a mayor</option>
                 <option value="price-desc">Precio: mayor a menor</option>
                 <option value="name-asc">Nombre: A – Z</option>
               </select>
 
-              <button type="button" id="reset-filters-btn" class="btn btn-ghost btn-sm">
+              <button
+                type="button"
+                id="reset-filters-btn"
+                class="btn btn-ghost btn-sm"
+              >
                 Limpiar filtros
               </button>
             </div>
@@ -159,7 +241,9 @@
         </div>
 
         <div class="catalog-status">
-          <span id="catalog-count" class="tabular-nums">Cargando catálogo...</span>
+          <span id="catalog-count" class="tabular-nums"
+            >Cargando catálogo...</span
+          >
         </div>
 
         <div id="catalog-grid" class="product-grid" aria-live="polite"></div>
@@ -170,7 +254,10 @@
       <div class="container site-footer__inner">
         <div class="site-footer__brand">
           <span class="brand-wordmark">Cyber<span>LUX</span></span>
-          <span class="site-footer__copy">© 2026 CyberLUX. Iluminación arquitectónica y decoración para el hogar.</span>
+          <span class="site-footer__copy"
+            >© 2026 CyberLUX. Iluminación arquitectónica y decoración para el
+            hogar.</span
+          >
         </div>
 
         <nav class="site-footer__links" aria-label="Enlaces del pie">
@@ -179,13 +266,17 @@
           <a href="carrito.html">Carrito y favoritos</a>
           <a href="contacto.html">Contacto</a>
           <a href="/cyberlux.zip" download="cyberlux.zip">Descargar ZIP</a>
-          <button type="button" class="theme-toggle js-theme-toggle" aria-pressed="true">
+          <button
+            type="button"
+            class="theme-toggle js-theme-toggle"
+            aria-pressed="true"
+          >
             Modo claro
           </button>
         </nav>
       </div>
     </footer>
 
-    <script type="module" src="/js/catalogo.js"></script>
+    <script type="module" src="js/catalogo.js"></script>
   </body>
 </html>

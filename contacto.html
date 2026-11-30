@@ -12,7 +12,8 @@
       (function () {
         try {
           var t = localStorage.getItem("boreal_theme");
-          document.documentElement.dataset.theme = t === "light" ? "light" : "dark";
+          document.documentElement.dataset.theme =
+            t === "light" ? "light" : "dark";
         } catch (e) {
           document.documentElement.dataset.theme = "dark";
         }
@@ -24,10 +25,10 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/variables.css" />
-    <link rel="stylesheet" href="/css/base.css" />
-    <link rel="stylesheet" href="/css/components.css" />
-    <link rel="stylesheet" href="/css/pages.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
   </head>
   <body>
     <header class="site-header">
@@ -37,8 +38,12 @@
         <nav class="site-nav" aria-label="Navegación principal">
           <a href="index.html" class="site-nav__link">Inicio</a>
           <a href="catalogo.html" class="site-nav__link">Catálogo</a>
-          <a href="catalogo.html?favoritos=1" class="site-nav__link">Favoritos</a>
-          <a href="contacto.html" class="site-nav__link" aria-current="page">Contacto</a>
+          <a href="catalogo.html?favoritos=1" class="site-nav__link"
+            >Favoritos</a
+          >
+          <a href="contacto.html" class="site-nav__link" aria-current="page"
+            >Contacto</a
+          >
         </nav>
 
         <div class="header-actions">
@@ -53,7 +58,15 @@
             aria-expanded="false"
             aria-controls="mobile-drawer"
           >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
               <line x1="3" y1="6" x2="21" y2="6" />
               <line x1="3" y1="12" x2="21" y2="12" />
               <line x1="3" y1="18" x2="21" y2="18" />
@@ -66,8 +79,15 @@
         <nav class="mobile-drawer__links" aria-label="Menú móvil">
           <a href="index.html" class="mobile-drawer__link">Inicio</a>
           <a href="catalogo.html" class="mobile-drawer__link">Catálogo</a>
-          <a href="catalogo.html?favoritos=1" class="mobile-drawer__link">Favoritos</a>
-          <a href="contacto.html" class="mobile-drawer__link" aria-current="page">Contacto</a>
+          <a href="catalogo.html?favoritos=1" class="mobile-drawer__link"
+            >Favoritos</a
+          >
+          <a
+            href="contacto.html"
+            class="mobile-drawer__link"
+            aria-current="page"
+            >Contacto</a
+          >
         </nav>
       </div>
     </header>
@@ -78,10 +98,15 @@
           <div>
             <h1 class="page-head__title">Asesoría en iluminación y hogar</h1>
             <p class="page-head__desc">
-              Te ayudamos a elegir luminarias, temperaturas de color, instalación de apliques y piezas decorativas para cada estancia.
+              Te ayudamos a elegir luminarias, temperaturas de color,
+              instalación de apliques y piezas decorativas para cada estancia.
             </p>
           </div>
-          <button type="button" class="theme-toggle js-theme-toggle" aria-pressed="true">
+          <button
+            type="button"
+            class="theme-toggle js-theme-toggle"
+            aria-pressed="true"
+          >
             Modo claro
           </button>
         </div>
@@ -91,25 +116,41 @@
         <div class="contact-layout">
           <aside class="contact-info-card">
             <div>
-              <h2 style="font-size: 1.25rem; margin-bottom: 14px;">Atención directa</h2>
+              <h2 style="font-size: 1.25rem; margin-bottom: 14px">
+                Atención directa
+              </h2>
               <div class="contact-detail-list">
                 <div class="contact-detail-item">
-                  <span class="contact-detail-item__label">Correo de soporte</span>
-                  <span class="contact-detail-item__value">hola@cyberlux.es</span>
+                  <span class="contact-detail-item__label"
+                    >Correo de soporte</span
+                  >
+                  <span class="contact-detail-item__value"
+                    >hola@cyberlux.es</span
+                  >
                 </div>
                 <div class="contact-detail-item">
-                  <span class="contact-detail-item__label">Tiempo de respuesta</span>
-                  <span class="contact-detail-item__value">Menos de 24 horas hábiles</span>
+                  <span class="contact-detail-item__label"
+                    >Tiempo de respuesta</span
+                  >
+                  <span class="contact-detail-item__value"
+                    >Menos de 24 horas hábiles</span
+                  >
                 </div>
                 <div class="contact-detail-item">
-                  <span class="contact-detail-item__label">Horario de taller</span>
-                  <span class="contact-detail-item__value">Lunes a viernes · 09:00 – 18:30</span>
+                  <span class="contact-detail-item__label"
+                    >Horario de taller</span
+                  >
+                  <span class="contact-detail-item__value"
+                    >Lunes a viernes · 09:00 – 18:30</span
+                  >
                 </div>
               </div>
             </div>
 
             <div>
-              <h3 style="font-size: 1rem; margin-bottom: 10px;">Preguntas frecuentes</h3>
+              <h3 style="font-size: 1rem; margin-bottom: 10px">
+                Preguntas frecuentes
+              </h3>
               <div class="faq-list">
                 <div>
                   <button
@@ -118,11 +159,16 @@
                     aria-expanded="false"
                     aria-controls="faq-1"
                   >
-                    <span>¿Realizan proyectos completos de iluminación residencial?</span>
+                    <span
+                      >¿Realizan proyectos completos de iluminación
+                      residencial?</span
+                    >
                     <span aria-hidden="true">+</span>
                   </button>
                   <div id="faq-1" class="faq-panel" hidden>
-                    Sí, preparamos propuestas por estancia con planos de puntos de luz, reguladores compatibles y envío protegido en 48 horas.
+                    Sí, preparamos propuestas por estancia con planos de puntos
+                    de luz, reguladores compatibles y envío protegido en 48
+                    horas.
                   </div>
                 </div>
                 <div>
@@ -136,7 +182,9 @@
                     <span aria-hidden="true">+</span>
                   </button>
                   <div id="faq-2" class="faq-panel" hidden>
-                    Cubre 3 años en fuentes LED, drivers y acabados, además de reposición inmediata si alguna pieza de vidrio sufre daños en el transporte.
+                    Cubre 3 años en fuentes LED, drivers y acabados, además de
+                    reposición inmediata si alguna pieza de vidrio sufre daños
+                    en el transporte.
                   </div>
                 </div>
                 <div>
@@ -150,7 +198,8 @@
                     <span aria-hidden="true">+</span>
                   </button>
                   <div id="faq-3" class="faq-panel" hidden>
-                    Dispones de 30 días para comprobar cómo encaja la luz y los materiales en tu hogar con devolución gratuita.
+                    Dispones de 30 días para comprobar cómo encaja la luz y los
+                    materiales en tu hogar con devolución gratuita.
                   </div>
                 </div>
               </div>
@@ -158,12 +207,16 @@
           </aside>
 
           <div id="contact-form-wrapper" class="contact-form-card">
-            <h2 style="font-size: 1.35rem; margin-bottom: 18px;">Envíanos tu consulta</h2>
+            <h2 style="font-size: 1.35rem; margin-bottom: 18px">
+              Envíanos tu consulta
+            </h2>
 
             <form id="contact-form" class="contact-form" novalidate>
               <div class="form-grid-2">
                 <div class="field-group">
-                  <label class="field-label" for="contact-name">Nombre completo *</label>
+                  <label class="field-label" for="contact-name"
+                    >Nombre completo *</label
+                  >
                   <input
                     id="contact-name"
                     name="nombre"
@@ -172,11 +225,17 @@
                     placeholder="Carlos Vega"
                     required
                   />
-                  <span class="field-error" id="err-contact-name" role="alert"></span>
+                  <span
+                    class="field-error"
+                    id="err-contact-name"
+                    role="alert"
+                  ></span>
                 </div>
 
                 <div class="field-group">
-                  <label class="field-label" for="contact-email">Correo electrónico *</label>
+                  <label class="field-label" for="contact-email"
+                    >Correo electrónico *</label
+                  >
                   <input
                     id="contact-email"
                     name="correo"
@@ -185,35 +244,72 @@
                     placeholder="carlos@ejemplo.com"
                     required
                   />
-                  <span class="field-error" id="err-contact-email" role="alert"></span>
+                  <span
+                    class="field-error"
+                    id="err-contact-email"
+                    role="alert"
+                  ></span>
                 </div>
               </div>
 
               <div class="form-grid-2">
                 <div class="field-group">
-                  <label class="field-label" for="contact-reason">Motivo de consulta *</label>
-                  <select id="contact-reason" name="motivo" class="field-select" required>
+                  <label class="field-label" for="contact-reason"
+                    >Motivo de consulta *</label
+                  >
+                  <select
+                    id="contact-reason"
+                    name="motivo"
+                    class="field-select"
+                    required
+                  >
                     <option value="">Selecciona una opción</option>
-                    <option value="Consulta sobre iluminación o decoración">Consulta sobre iluminación o decoración</option>
-                    <option value="Proyecto residencial o interiorismo">Proyecto residencial o interiorismo</option>
-                    <option value="Soporte de instalación y garantía">Soporte de instalación y garantía</option>
+                    <option value="Consulta sobre iluminación o decoración">
+                      Consulta sobre iluminación o decoración
+                    </option>
+                    <option value="Proyecto residencial o interiorismo">
+                      Proyecto residencial o interiorismo
+                    </option>
+                    <option value="Soporte de instalación y garantía">
+                      Soporte de instalación y garantía
+                    </option>
                     <option value="Otro">Otro</option>
                   </select>
-                  <span class="field-error" id="err-contact-reason" role="alert"></span>
+                  <span
+                    class="field-error"
+                    id="err-contact-reason"
+                    role="alert"
+                  ></span>
                 </div>
 
                 <div class="field-group">
-                  <label class="field-label" for="contact-product">Producto relacionado (opcional)</label>
-                  <select id="contact-product" name="producto" class="field-select">
+                  <label class="field-label" for="contact-product"
+                    >Producto relacionado (opcional)</label
+                  >
+                  <select
+                    id="contact-product"
+                    name="producto"
+                    class="field-select"
+                  >
                     <option value="">Ninguno en específico</option>
                   </select>
                 </div>
               </div>
 
               <div class="field-group">
-                <div style="display: flex; align-items: baseline; justify-content: space-between;">
-                  <label class="field-label" for="contact-message">Mensaje *</label>
-                  <span id="message-char-count" class="field-hint tabular-nums">0 / 500 caracteres</span>
+                <div
+                  style="
+                    display: flex;
+                    align-items: baseline;
+                    justify-content: space-between;
+                  "
+                >
+                  <label class="field-label" for="contact-message"
+                    >Mensaje *</label
+                  >
+                  <span id="message-char-count" class="field-hint tabular-nums"
+                    >0 / 500 caracteres</span
+                  >
                 </div>
                 <textarea
                   id="contact-message"
@@ -223,21 +319,37 @@
                   maxlength="500"
                   required
                 ></textarea>
-                <span class="field-error" id="err-contact-message" role="alert"></span>
+                <span
+                  class="field-error"
+                  id="err-contact-message"
+                  role="alert"
+                ></span>
               </div>
 
               <div class="field-group">
                 <label class="checkbox-field" for="contact-privacy">
-                  <input id="contact-privacy" name="privacidad" type="checkbox" required />
+                  <input
+                    id="contact-privacy"
+                    name="privacidad"
+                    type="checkbox"
+                    required
+                  />
                   <span>
-                    Acepto el tratamiento de mis datos exclusivamente para responder a esta consulta técnica. *
+                    Acepto el tratamiento de mis datos exclusivamente para
+                    responder a esta consulta técnica. *
                   </span>
                 </label>
-                <span class="field-error" id="err-contact-privacy" role="alert"></span>
+                <span
+                  class="field-error"
+                  id="err-contact-privacy"
+                  role="alert"
+                ></span>
               </div>
 
               <div>
-                <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                <button type="submit" class="btn btn-primary">
+                  Enviar mensaje
+                </button>
               </div>
             </form>
           </div>
@@ -249,7 +361,10 @@
       <div class="container site-footer__inner">
         <div class="site-footer__brand">
           <span class="brand-wordmark">Cyber<span>LUX</span></span>
-          <span class="site-footer__copy">© 2026 CyberLUX. Iluminación arquitectónica y decoración para el hogar.</span>
+          <span class="site-footer__copy"
+            >© 2026 CyberLUX. Iluminación arquitectónica y decoración para el
+            hogar.</span
+          >
         </div>
 
         <nav class="site-footer__links" aria-label="Enlaces del pie">
@@ -258,13 +373,17 @@
           <a href="carrito.html">Carrito y favoritos</a>
           <a href="contacto.html">Contacto</a>
           <a href="/cyberlux.zip" download="cyberlux.zip">Descargar ZIP</a>
-          <button type="button" class="theme-toggle js-theme-toggle" aria-pressed="true">
+          <button
+            type="button"
+            class="theme-toggle js-theme-toggle"
+            aria-pressed="true"
+          >
             Modo claro
           </button>
         </nav>
       </div>
     </footer>
 
-    <script type="module" src="/js/contacto.js"></script>
+    <script type="module" src="js/contacto.js"></script>
   </body>
 </html>

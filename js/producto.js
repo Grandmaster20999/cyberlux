@@ -89,7 +89,7 @@ async function initProductDetail() {
               src="${escapeHtml(product.imagen)}"
               alt="${escapeHtml(product.nombre)}"
               referrerpolicy="no-referrer"
-              onerror="this.onerror=null;this.src='${escapeHtml(product.imagenFallback || "/img/p1.svg")}';"
+              onerror="this.onerror=null;this.src='${escapeHtml(product.imagenFallback || "img/p1.svg")}';"
             />
           </div>
         </div>

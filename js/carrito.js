@@ -59,7 +59,7 @@ function renderCartView() {
                 src="${escapeHtml(item.product.imagen)}"
                 alt="${escapeHtml(item.product.nombre)}"
                 referrerpolicy="no-referrer"
-                onerror="this.onerror=null;this.src='${escapeHtml(item.product.imagenFallback || "/img/p1.svg")}';"
+                onerror="this.onerror=null;this.src='${escapeHtml(item.product.imagenFallback || "img/p1.svg")}';"
               />
             </a>
             <div class="cart-item__info">

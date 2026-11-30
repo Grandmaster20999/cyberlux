@@ -28,7 +28,7 @@ export async function fetchProducts() {
   if (cachedProducts) {
     return cachedProducts;
   }
-  const response = await fetch("/data/productos.json");
+  const response = await fetch("data/productos.json");
   if (!response.ok) {
     throw new Error("No se pudo cargar el catálogo de productos.");
   }
@@ -104,9 +104,14 @@ export function addToCart(product, cantidad = 1, acabado = null) {
     return;
   }
   const chosenFinish =
-    acabado || (product.acabados && product.acabados[0] ? product.acabados[0].nombre : "Estándar");
+    acabado ||
+    (product.acabados && product.acabados[0]
+      ? product.acabados[0].nombre
+      : "Estándar");
   const cart = getCart();
-  const existing = cart.find((item) => item.id === product.id && item.acabado === chosenFinish);
+  const existing = cart.find(
+    (item) => item.id === product.id && item.acabado === chosenFinish,
+  );
   if (existing) {
     existing.cantidad += cantidad;
   } else {
@@ -122,17 +127,22 @@ export function addToCart(product, cantidad = 1, acabado = null) {
 
 export function updateCartQty(id, acabado, delta) {
   const cart = getCart();
-  const target = cart.find((item) => item.id === id && item.acabado === acabado);
+  const target = cart.find(
+    (item) => item.id === id && item.acabado === acabado,
+  );
   if (!target) return;
   target.cantidad += delta;
-  const nextCart = target.cantidad <= 0
-    ? cart.filter((item) => !(item.id === id && item.acabado === acabado))
-    : cart;
+  const nextCart =
+    target.cantidad <= 0
+      ? cart.filter((item) => !(item.id === id && item.acabado === acabado))
+      : cart;
   saveCart(nextCart);
 }
 
 export function removeFromCart(id, acabado) {
-  const nextCart = getCart().filter((item) => !(item.id === id && item.acabado === acabado));
+  const nextCart = getCart().filter(
+    (item) => !(item.id === id && item.acabado === acabado),
+  );
   saveCart(nextCart);
 }
 
@@ -174,7 +184,7 @@ export function toggleFavorite(id, productName = "") {
   showToast(
     exists
       ? `Eliminado de favoritos${productName ? `: ${productName}` : ""}`
-      : `Guardado en favoritos${productName ? `: ${productName}` : ""}`
+      : `Guardado en favoritos${productName ? `: ${productName}` : ""}`,
   );
   return !exists;
 }
@@ -213,7 +223,7 @@ export function renderProductCard(product) {
   const favActive = isFavorite(product.id);
   const stockLabel = product.enStock ? "En stock" : "Bajo pedido";
   const detailUrl = `producto.html?id=${encodeURIComponent(product.id)}`;
-  const fallbackImg = product.imagenFallback || "/img/p1.svg";
+  const fallbackImg = product.imagenFallback || "img/p1.svg";
 
   return `
     <article class="product-card" data-product-id="${escapeHtml(product.id)}">
@@ -268,7 +278,11 @@ export function renderProductCard(product) {
   `;
 }
 
-export function bindProductCardActions(container, products, onFavoritesChange = null) {
+export function bindProductCardActions(
+  container,
+  products,
+  onFavoritesChange = null,
+) {
   if (!container) return;
   container.addEventListener("click", (event) => {
     const addBtn = event.target.closest(".js-add-cart");
@@ -286,7 +300,10 @@ export function bindProductCardActions(container, products, onFavoritesChange = 
       const active = toggleFavorite(id, product ? product.nombre : "");
       favBtn.classList.toggle("is-active", active);
       favBtn.setAttribute("aria-pressed", String(active));
-      favBtn.setAttribute("aria-label", active ? "Quitar de favoritos" : "Guardar en favoritos");
+      favBtn.setAttribute(
+        "aria-label",
+        active ? "Quitar de favoritos" : "Guardar en favoritos",
+      );
       const svg = favBtn.querySelector("svg");
       if (svg) svg.setAttribute("fill", active ? "currentColor" : "none");
       if (typeof onFavoritesChange === "function") {

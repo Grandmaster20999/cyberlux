@@ -4,12 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Página no encontrada — CyberLUX</title>
-    <meta name="description" content="La página solicitada no existe en CyberLUX." />
+    <meta
+      name="description"
+      content="La página solicitada no existe en CyberLUX."
+    />
     <script>
       (function () {
         try {
           var t = localStorage.getItem("boreal_theme");
-          document.documentElement.dataset.theme = t === "light" ? "light" : "dark";
+          document.documentElement.dataset.theme =
+            t === "light" ? "light" : "dark";
         } catch (e) {
           document.documentElement.dataset.theme = "dark";
         }
@@ -21,10 +25,10 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/variables.css" />
-    <link rel="stylesheet" href="/css/base.css" />
-    <link rel="stylesheet" href="/css/components.css" />
-    <link rel="stylesheet" href="/css/pages.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
   </head>
   <body>
     <header class="site-header">
@@ -34,7 +38,9 @@
         <nav class="site-nav" aria-label="Navegación principal">
           <a href="index.html" class="site-nav__link">Inicio</a>
           <a href="catalogo.html" class="site-nav__link">Catálogo</a>
-          <a href="catalogo.html?favoritos=1" class="site-nav__link">Favoritos</a>
+          <a href="catalogo.html?favoritos=1" class="site-nav__link"
+            >Favoritos</a
+          >
           <a href="contacto.html" class="site-nav__link">Contacto</a>
         </nav>
 
@@ -50,7 +56,15 @@
             aria-expanded="false"
             aria-controls="mobile-drawer"
           >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
               <line x1="3" y1="6" x2="21" y2="6" />
               <line x1="3" y1="12" x2="21" y2="12" />
               <line x1="3" y1="18" x2="21" y2="18" />
@@ -63,23 +77,28 @@
         <nav class="mobile-drawer__links" aria-label="Menú móvil">
           <a href="index.html" class="mobile-drawer__link">Inicio</a>
           <a href="catalogo.html" class="mobile-drawer__link">Catálogo</a>
-          <a href="catalogo.html?favoritos=1" class="mobile-drawer__link">Favoritos</a>
+          <a href="catalogo.html?favoritos=1" class="mobile-drawer__link"
+            >Favoritos</a
+          >
           <a href="contacto.html" class="mobile-drawer__link">Contacto</a>
         </nav>
       </div>
     </header>
 
     <main class="error-page">
-      <div class="container" style="display: flex; justify-content: center;">
+      <div class="container" style="display: flex; justify-content: center">
         <div class="error-card">
           <span class="error-card__code tabular-nums">404</span>
-          <h1 style="font-size: 1.75rem;">Página no encontrada</h1>
-          <p style="color: var(--text-secondary);">
-            La ruta que buscas no existe o fue trasladada. Puedes volver al inicio o explorar todo el catálogo.
+          <h1 style="font-size: 1.75rem">Página no encontrada</h1>
+          <p style="color: var(--text-secondary)">
+            La ruta que buscas no existe o fue trasladada. Puedes volver al
+            inicio o explorar todo el catálogo.
           </p>
-          <div class="hero__actions" style="justify-content: center;">
+          <div class="hero__actions" style="justify-content: center">
             <a href="index.html" class="btn btn-primary">Volver al inicio</a>
-            <a href="catalogo.html" class="btn btn-secondary">Explorar catálogo</a>
+            <a href="catalogo.html" class="btn btn-secondary"
+              >Explorar catálogo</a
+            >
           </div>
         </div>
       </div>
@@ -89,7 +108,10 @@
       <div class="container site-footer__inner">
         <div class="site-footer__brand">
           <span class="brand-wordmark">Cyber<span>LUX</span></span>
-          <span class="site-footer__copy">© 2026 CyberLUX. Iluminación arquitectónica y decoración para el hogar.</span>
+          <span class="site-footer__copy"
+            >© 2026 CyberLUX. Iluminación arquitectónica y decoración para el
+            hogar.</span
+          >
         </div>
 
         <nav class="site-footer__links" aria-label="Enlaces del pie">
@@ -98,7 +120,11 @@
           <a href="carrito.html">Carrito y favoritos</a>
           <a href="contacto.html">Contacto</a>
           <a href="/cyberlux.zip" download="cyberlux.zip">Descargar ZIP</a>
-          <button type="button" class="theme-toggle js-theme-toggle" aria-pressed="true">
+          <button
+            type="button"
+            class="theme-toggle js-theme-toggle"
+            aria-pressed="true"
+          >
             Modo claro
           </button>
         </nav>
@@ -106,7 +132,7 @@
     </footer>
 
     <script type="module">
-      import { initShell } from "/js/main.js";
+      import { initShell } from "js/main.js";
       document.addEventListener("DOMContentLoaded", initShell);
     </script>
   </body>

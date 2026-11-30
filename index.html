@@ -8,7 +8,10 @@
       name="description"
       content="Catálogo multipágina de iluminación y decoración para el hogar con filtros dinámicos, carrito, favoritos, modo oscuro estilo Gemini y formulario validado."
     />
-    <meta property="og:title" content="CyberLUX — Iluminación y Decoración de Hogares" />
+    <meta
+      property="og:title"
+      content="CyberLUX — Iluminación y Decoración de Hogares"
+    />
     <meta
       property="og:description"
       content="Lámparas arquitectónicas, apliques de luz indirecta, espejos LED y piezas de cerámica para el hogar."
@@ -18,7 +21,8 @@
       (function () {
         try {
           var t = localStorage.getItem("boreal_theme");
-          document.documentElement.dataset.theme = t === "light" ? "light" : "dark";
+          document.documentElement.dataset.theme =
+            t === "light" ? "light" : "dark";
         } catch (e) {
           document.documentElement.dataset.theme = "dark";
         }
@@ -30,10 +34,10 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/variables.css" />
-    <link rel="stylesheet" href="/css/base.css" />
-    <link rel="stylesheet" href="/css/components.css" />
-    <link rel="stylesheet" href="/css/pages.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
   </head>
   <body>
     <header class="site-header">
@@ -41,9 +45,13 @@
         <a href="index.html" class="brand-wordmark">Cyber<span>LUX</span></a>
 
         <nav class="site-nav" aria-label="Navegación principal">
-          <a href="index.html" class="site-nav__link" aria-current="page">Inicio</a>
+          <a href="index.html" class="site-nav__link" aria-current="page"
+            >Inicio</a
+          >
           <a href="catalogo.html" class="site-nav__link">Catálogo</a>
-          <a href="catalogo.html?favoritos=1" class="site-nav__link">Favoritos</a>
+          <a href="catalogo.html?favoritos=1" class="site-nav__link"
+            >Favoritos</a
+          >
           <a href="contacto.html" class="site-nav__link">Contacto</a>
         </nav>
 
@@ -59,7 +67,15 @@
             aria-expanded="false"
             aria-controls="mobile-drawer"
           >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
               <line x1="3" y1="6" x2="21" y2="6" />
               <line x1="3" y1="12" x2="21" y2="12" />
               <line x1="3" y1="18" x2="21" y2="18" />
@@ -70,9 +86,13 @@
 
       <div id="mobile-drawer" class="mobile-drawer">
         <nav class="mobile-drawer__links" aria-label="Menú móvil">
-          <a href="index.html" class="mobile-drawer__link" aria-current="page">Inicio</a>
+          <a href="index.html" class="mobile-drawer__link" aria-current="page"
+            >Inicio</a
+          >
           <a href="catalogo.html" class="mobile-drawer__link">Catálogo</a>
-          <a href="catalogo.html?favoritos=1" class="mobile-drawer__link">Favoritos</a>
+          <a href="catalogo.html?favoritos=1" class="mobile-drawer__link"
+            >Favoritos</a
+          >
           <a href="contacto.html" class="mobile-drawer__link">Contacto</a>
         </nav>
       </div>
@@ -83,14 +103,25 @@
         <div class="container hero__grid">
           <div class="hero__content">
             <span class="hero__kicker">Colección Hogar 2026</span>
-            <h1 class="hero__title">Luz serena y objetos esenciales para tu hogar</h1>
+            <h1 class="hero__title">
+              Luz serena y objetos esenciales para tu hogar
+            </h1>
             <p class="hero__lead">
-              Lámparas de pie y sobremesa, apliques de luz indirecta y piezas de cerámica y vidrio diseñadas para vestir cada estancia con calidez.
+              Lámparas de pie y sobremesa, apliques de luz indirecta y piezas de
+              cerámica y vidrio diseñadas para vestir cada estancia con calidez.
             </p>
             <div class="hero__actions">
-              <a href="catalogo.html" class="btn btn-primary">Explorar catálogo</a>
-              <a href="contacto.html" class="btn btn-secondary">Asesoría en iluminación</a>
-              <button type="button" class="theme-toggle js-theme-toggle" aria-pressed="true">
+              <a href="catalogo.html" class="btn btn-primary"
+                >Explorar catálogo</a
+              >
+              <a href="contacto.html" class="btn btn-secondary"
+                >Asesoría en iluminación</a
+              >
+              <button
+                type="button"
+                class="theme-toggle js-theme-toggle"
+                aria-pressed="true"
+              >
                 Modo claro
               </button>
             </div>
@@ -99,10 +130,13 @@
           <div class="hero__visual">
             <div class="hero__image-wrap">
               <img
-                src="/src/assets/images/cyberlux_arc_lamp_1795139872545.jpg"
+                src="src/assets/images/cyberlux_arc_lamp_1795139872545.jpg"
                 alt="Lámpara de Pie Arco Bruma con pantalla de vidrio opalino"
                 referrerpolicy="no-referrer"
-                onerror="this.onerror=null;this.src='/img/p1.svg';"
+                onerror="
+                  this.onerror = null;
+                  this.src = '/img/p1.svg';
+                "
               />
             </div>
             <div class="hero__caption">
@@ -112,9 +146,13 @@
                   <span aria-hidden="true">·</span>
                   <span class="tabular-nums">CLX-LM-01</span>
                 </div>
-                <strong style="font-family: var(--font-display);">Lámpara de Pie Arco Bruma</strong>
+                <strong style="font-family: var(--font-display)"
+                  >Lámpara de Pie Arco Bruma</strong
+                >
               </div>
-              <a href="producto.html?id=p1" class="hero__caption-link">Ver ficha técnica</a>
+              <a href="producto.html?id=p1" class="hero__caption-link"
+                >Ver ficha técnica</a
+              >
             </div>
           </div>
         </div>
@@ -124,15 +162,24 @@
         <div class="container">
           <div class="section__header">
             <div>
-              <h2 id="featured-heading" class="section__title">Piezas destacadas</h2>
+              <h2 id="featured-heading" class="section__title">
+                Piezas destacadas
+              </h2>
               <p class="section__subtitle">
-                Selección esencial lista para envío en 48 horas con garantía directa.
+                Selección esencial lista para envío en 48 horas con garantía
+                directa.
               </p>
             </div>
-            <a href="catalogo.html" class="btn btn-secondary">Ver los 8 productos</a>
+            <a href="catalogo.html" class="btn btn-secondary"
+              >Ver los 8 productos</a
+            >
           </div>
 
-          <div id="featured-grid" class="product-grid product-grid--4" aria-live="polite"></div>
+          <div
+            id="featured-grid"
+            class="product-grid product-grid--4"
+            aria-live="polite"
+          ></div>
         </div>
       </section>
 
@@ -143,21 +190,26 @@
               <span class="specs-strip__value tabular-nums">48 h</span>
               <span class="specs-strip__label">Embalaje protegido</span>
               <span class="specs-strip__desc">
-                Envío sin coste adicional en pedidos superiores a $300 con protección especial para vidrio y cerámica.
+                Envío sin coste adicional en pedidos superiores a $300 con
+                protección especial para vidrio y cerámica.
               </span>
             </div>
             <div class="specs-strip__item">
-              <span class="specs-strip__value tabular-nums">2700 K · Ra ≥ 95</span>
+              <span class="specs-strip__value tabular-nums"
+                >2700 K · Ra ≥ 95</span
+              >
               <span class="specs-strip__label">Confort lumínico</span>
               <span class="specs-strip__desc">
-                Óptica sin parpadeo y luz cálida regulable pensada para salones, dormitorios y zonas de lectura.
+                Óptica sin parpadeo y luz cálida regulable pensada para salones,
+                dormitorios y zonas de lectura.
               </span>
             </div>
             <div class="specs-strip__item">
               <span class="specs-strip__value tabular-nums">3 años</span>
               <span class="specs-strip__label">Materiales nobles</span>
               <span class="specs-strip__desc">
-                Vidrio soplado, gres esmaltado y aluminio anodizado con módulos LED reemplazables.
+                Vidrio soplado, gres esmaltado y aluminio anodizado con módulos
+                LED reemplazables.
               </span>
             </div>
           </div>
@@ -169,7 +221,10 @@
       <div class="container site-footer__inner">
         <div class="site-footer__brand">
           <span class="brand-wordmark">Cyber<span>LUX</span></span>
-          <span class="site-footer__copy">© 2026 CyberLUX. Iluminación arquitectónica y decoración para el hogar.</span>
+          <span class="site-footer__copy"
+            >© 2026 CyberLUX. Iluminación arquitectónica y decoración para el
+            hogar.</span
+          >
         </div>
 
         <nav class="site-footer__links" aria-label="Enlaces del pie">
@@ -178,13 +233,17 @@
           <a href="carrito.html">Carrito y favoritos</a>
           <a href="contacto.html">Contacto</a>
           <a href="/cyberlux.zip" download="cyberlux.zip">Descargar ZIP</a>
-          <button type="button" class="theme-toggle js-theme-toggle" aria-pressed="true">
+          <button
+            type="button"
+            class="theme-toggle js-theme-toggle"
+            aria-pressed="true"
+          >
             Modo claro
           </button>
         </nav>
       </div>
     </footer>
 
-    <script type="module" src="/js/inicio.js"></script>
+    <script type="module" src="js/inicio.js"></script>
   </body>
 </html>
